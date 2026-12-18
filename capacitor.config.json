@@ -1,0 +1,6 @@
+{
+  "appId": "com.ppay.gateway",
+  "appName": "PPAY Gateway Demo",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
